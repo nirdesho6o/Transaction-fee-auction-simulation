@@ -69,8 +69,8 @@ Systems that encourage truthful bidding lead to better outcomes.
 
 ## How to Run
 
-pip install numpy matplotlib  
-python simulation.py  
+`pip install numpy matplotlib`  
+`python simulation.py`  
 
 ---
 
